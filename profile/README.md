@@ -21,11 +21,11 @@
 
 ## BUNYX on GitHub
 
-BUNYX is a creative brand founded by Cassie and operated by CESRB Creative LLC. It is Cassie’s home for gaming, technology, self-hosting, and the things she builds.
+Hey, I’m Cassie. BUNYX is my creative brand and my home for gaming, technology, self-hosting, and the things I build.
 
 **[BUNYX-Docker](https://github.com/BUNYXcc/BUNYX-Docker)** is a modular collection of reusable Docker Compose configurations for self-hosting and homelabs.
 
-**[BUNYX Guides](https://bunyx.cc/guides/)** is where Cassie publishes tutorials, walkthroughs, and video show notes.
+**[BUNYX Guides](https://bunyx.cc/guides/)** is where I publish tutorials, walkthroughs, and video show notes.
 
 ---
 
