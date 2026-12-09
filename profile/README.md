@@ -12,13 +12,6 @@
   <a href="https://bunyx.cc/links/">All Links</a>
 </p>
 
-<p align="center">
-  <a href="https://twitch.tv/bunyxcc">Twitch</a> ·
-  <a href="https://www.youtube.com/@bunyxcc">YouTube</a> ·
-  <a href="https://www.instagram.com/bunyxcc/">Instagram</a> ·
-  <a href="https://www.tiktok.com/@bunyxcc">TikTok</a>
-</p>
-
 ## BUNYX on GitHub
 
 Hey, I’m Cassie. BUNYX is my creative brand and my home for gaming, technology, self-hosting, and the things I build.
