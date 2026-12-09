@@ -9,7 +9,14 @@
 <p align="center">
   <a href="https://bunyx.cc/">Website</a> ·
   <a href="https://bunyx.cc/guides/">Guides</a> ·
-  <a href="https://bunyx.cc/links/">Socials</a>
+  <a href="https://bunyx.cc/links/">All Links</a>
+</p>
+
+<p align="center">
+  <a href="https://twitch.tv/bunyxcc">Twitch</a> ·
+  <a href="https://www.youtube.com/@bunyxcc">YouTube</a> ·
+  <a href="https://www.instagram.com/bunyxcc/">Instagram</a> ·
+  <a href="https://www.tiktok.com/@bunyxcc">TikTok</a>
 </p>
 
 ## BUNYX on GitHub
