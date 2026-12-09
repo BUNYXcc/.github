@@ -16,7 +16,7 @@
 
 BUNYX is Cassie’s home for gaming, tech, and the things she builds.
 
-**[BUNYX Guides](https://github.com/BUNYXcc/BUNYX-Guides)** is the source for the tutorials, walkthroughs, and video show notes published at [bunyx.cc/guides](https://bunyx.cc/guides/).
+**[BUNYX Guides](https://bunyx.cc/guides/)** is where Cassie publishes tutorials, walkthroughs, and video show notes.
 
 ---
 
